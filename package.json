@@ -1,0 +1,14 @@
+{
+  "name": "belatte-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BELATTE coffee online store. No dependencies: Node.js 22.13+ with built-in SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "reset": "node -e \"for (const f of ['data/store.db','data/store.db-wal','data/store.db-shm']) require('fs').rmSync(f,{force:true}); console.log('Database deleted. It will be recreated on the next start.')\""
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
