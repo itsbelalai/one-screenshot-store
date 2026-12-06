@@ -1,5 +1,7 @@
 # Your own online store, made with Claude
 
+**🇪🇬 بالعربي:** [README.ar.md](README.ar.md)
+
 This is the exact store from my video. I built it with Claude from **one screenshot and one prompt**, then told Claude to make it mine.
 
 It's a real, working store, not a picture of one:
